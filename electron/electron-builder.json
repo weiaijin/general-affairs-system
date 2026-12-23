@@ -1,0 +1,41 @@
+{
+  "appId": "com.school.generalaffairs",
+  "productName": "总务处管理系统",
+  "electronVersion": "28.3.3",
+  "extraMetadata": {
+    "name": "general-affairs-system",
+    "version": "1.0.0",
+    "main": "electron/main.js"
+  },
+  "directories": {
+    "output": "E:/5 总务处管理系统/electron/dist-build-20261215"
+  },
+  "files": [
+    "index.html",
+    "总务处.ico",
+    "总务处.png",
+    "pages/**/*",
+    "assets/**/*",
+    "tupian/**/*",
+    "!首页图片/**/*",
+    "electron/main.js",
+    "electron/preload.js",
+    "electron/photo-thumb.js",
+    "!electron/node_modules/**",
+    "!electron/dist-electron/**",
+    "!tools/**",
+    "!**/*.bak",
+    "!**/*.bak-*"
+  ],
+  "win": {
+    "target": [{ "target": "nsis", "arch": ["x64"] }],
+    "icon": "总务处.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "总务处管理系统"
+  }
+}
