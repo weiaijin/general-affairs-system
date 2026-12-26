@@ -1,6 +1,6 @@
 {
   "name": "general-affairs-system",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "总务处管理系统 - 独立桌面版",
   "main": "electron/main.js",
   "private": true,
